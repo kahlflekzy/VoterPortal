@@ -17,10 +17,10 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from vp.views import NoteViewSet
+from vp.views import VoterViewSet
 
 router = DefaultRouter()
-router.register(r'voters', NoteViewSet, basename='note')
+router.register(r'voters', VoterViewSet, basename='voter')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
