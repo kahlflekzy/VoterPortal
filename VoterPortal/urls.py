@@ -20,7 +20,7 @@ from rest_framework.routers import DefaultRouter
 from vp.views import NoteViewSet
 
 router = DefaultRouter()
-router.register(r'notes', NoteViewSet, basename='note')
+router.register(r'voters', NoteViewSet, basename='note')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
