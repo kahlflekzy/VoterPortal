@@ -10,7 +10,7 @@ class Voter(models.Model):
     middle_name = models.CharField(max_length=100)
     surname = models.CharField(max_length=100)
     vin = models.CharField("Voter Identification Number", max_length=19)
-    ban = models.CharField("Bank Account Number", max_length=100)
+    ban = models.CharField("Bank Account Number", max_length=11)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
